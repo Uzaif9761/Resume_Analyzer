@@ -1,0 +1,13 @@
+{
+  "resume_analysis": {
+    "ats_score": 61,
+    "keyword_matches": 39,
+    "total_keywords": 210,
+    "formatting_score": 100,
+    "readability_component": 80,
+    "flesch_kincaid_grade": 14.27,
+    "coleman_liau_index": 111.93,
+    "flesch_reading_ease": 25.25,
+    "sections_found": 4
+  }
+}
